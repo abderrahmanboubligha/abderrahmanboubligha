@@ -1,85 +1,107 @@
+[![Abderrahman Boubligha — Mobile and full-stack developer in Marrakech, Morocco. Flutter, Java, Spring Boot and Angular.](assets/profile.svg)](https://www.abderrahman.me)
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B1220,55:164E63,100:0891B2&amp;height=145&amp;section=header" width="100%" alt="" />
+**[View my portfolio ↗](https://www.abderrahman.me)** 　·　 **[Email me ↗](mailto:abderrahmanboubligha@gmail.com)**
 
-<h1>Abderrahman Boubligha</h1>
-<p><strong>Flutter &amp; Full-Stack Engineer</strong></p>
-
-<p>
-I build and ship mobile apps, APIs, and web dashboards.<br/>
-My work spans e-commerce, ride-hailing, and enterprise software.
-</p>
-
-<a href="https://www.abderrahman.me"><img src="https://img.shields.io/badge/PORTFOLIO-0891B2?style=for-the-badge" alt="Portfolio" /></a>
-<a href="mailto:abderrahmanboubligha@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0B1220?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
-
-<p><sub>Lens, France · Open to remote and hybrid roles and freelance projects</sub></p>
+Open to remote and hybrid roles and freelance projects
 
 </div>
 
-## 🚀 Featured projects
+## Hi, I’m Abderrahman
 
-| Project | What I built | Technologies |
-| :--- | :--- | :--- |
-| **[Balbazaar ↗](https://balbazaarapp.com)** | E-commerce platform with dedicated apps for customers and vendors | Flutter · REST APIs · Firebase |
-| **[Drively ↗](https://drively.sa)** | Ride-hailing platform for Saudi Arabia with separate rider and driver apps | Flutter · Maps · Real-time features |
-| **[Yellow Chicken SA ↗](https://yellowchickensa.com)** | Online ordering and delivery across web and mobile | Flutter · Web |
-| **[Althurayasa ↗](https://althurayasa.com)** | E-commerce platform with a Flutter frontend and REST API integration | Flutter · REST APIs |
-| **Somali Wellness** | E-commerce platform with separate apps for customers and couriers | Flutter · Firebase |
-| **Atatti** | Web showroom for exploring furniture in 3D | Angular · 3D Web |
+I’m a **Flutter, Java, Spring Boot and Angular developer** based in Marrakech. I build apps for both sides of a service, from riders and drivers in Saudi Arabia to shoppers and vendors on Balbazaar.
 
-## 👨‍💻 About me
+I also work on the systems behind those apps. At Prominent Expert, I built Spring Boot APIs and connected them to Flutter apps. At Zynerator, I worked on the web tools teams use to track stock and production.
 
-I have **2+ years of experience** building software for users in France, Saudi Arabia, and Morocco. I work across the product, from Flutter apps released on the App Store and Google Play to Spring Boot APIs and Angular dashboards. I’ve also led freelance mobile developers, assigned work, and reviewed code.
+## Selected work
 
-- 🎓 Master’s student in Artificial Intelligence & Applications
-- ☁️ AWS Certified Developer – Associate
-- 🌍 Arabic (native) · English (C1+) · French (B2) · German (B1)
+### OCP · Enterprise operations
 
-## 🛠️ Tech stack
+**Java　/　Spring Boot　/　Angular**
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+During my internship at Zynerator, I built backend services and web interfaces for the OCP project. I contributed to ScenarioFlux and modules for handling requests, tracking inventory and production, and managing risk.
 
-| Area | Technologies |
-| :--- | :--- |
-| **Mobile** | Flutter · Dart · Kotlin · Swift · React Native |
-| **Backend** | Java · Spring Boot · Django · Python · PHP · REST APIs |
-| **Web** | Angular · TypeScript · JavaScript |
-| **Data** | PostgreSQL · MySQL · MongoDB · Firebase |
-| **Cloud & tools** | AWS · Git · Linux · Figma |
+### [Drively ↗](https://drively.sa) · Ride-hailing in Saudi Arabia
 
-## 💼 Experience
+**Flutter　/　Maps　/　Real-time updates**
 
-**Flutter Developer · Prominent Expert**  
-*Oct 2025 – Apr 2026 · Saudi Arabia, remote*  
-Built and maintained Flutter apps for Saudi clients, integrated REST APIs, and delivered features from client requirements.
+I worked on two mobile apps for the same trip. The rider app handles the passenger experience, while the driver app brings maps and live trip updates into the driver’s workflow.
 
-**Freelance Flutter Developer · Mostaql**  
-*Mar 2025 – Mar 2026*  
-Built Android and iOS apps and led a mobile team through task allocation and code reviews.
+### [Balbazaar ↗](https://balbazaarapp.com) · E-commerce
 
-**Full-Stack Developer Intern · Zynerator, OCP project**  
-*Apr 2025 – Jun 2025*  
-Worked on Spring Boot APIs and Angular interfaces for ScenarioFlux, request management, stock and production tracking, and risk management.
+**Flutter　/　REST APIs　/　Firebase**
 
-**Flutter Developer Intern · Zynerator**  
-*Oct 2024 – Mar 2025 · Remote*  
-Built Flutter features for enterprise applications backed by Spring Boot.
+I built separate apps for shoppers and vendors. Each has its own interface for the part of the marketplace that person uses.
+
+| More projects | What I built |
+| --- | --- |
+| [Yellow Chicken SA ↗](https://yellowchickensa.com) | Web and mobile ordering for a restaurant delivery service |
+| [Althurayasa ↗](https://althurayasa.com) | A Flutter storefront connected to REST APIs |
+| **Somali Wellness** | Dedicated Flutter apps for customers and couriers using Firebase |
+| **Atatti** | An Angular showroom where visitors can explore furniture in 3D |
+
+## Tools I use
+
+| Mobile | Backend | Web | Data & tools |
+| --- | --- | --- | --- |
+| Flutter · Dart | Java · Spring Boot · REST | Angular · TypeScript · HTML · CSS | PostgreSQL · MySQL · Firebase · Git · GitHub |
 
 <details>
-<summary><strong>📚 Additional training</strong></summary>
+<summary><strong>More technologies I’ve worked with</strong></summary>
 
-- Java + Spring Boot: REST APIs & Microservices
-- Dart & Flutter Complete Course
-- Firebase + Flutter Chat Apps
-- AngularJS Beginner to Advanced
-- Figma UI/UX Masterclass
+Kotlin, Swift, React Native, Python, Django, PHP, JavaScript, MongoDB, AWS, Linux and Figma.
+
+</details>
+
+## Experience
+
+<details>
+<summary><strong>Prominent Expert · Flutter &amp; Spring Boot Developer</strong> — Oct 2025 to Oct 2026</summary>
+
+Remote · Saudi Arabia
+
+I developed and maintained Flutter apps for Saudi clients, built Spring Boot services and integrated REST APIs into the mobile apps.
+
+</details>
+
+<details>
+<summary><strong>Mostaql · Freelance Flutter Developer</strong> — Mar 2025 to Mar 2026</summary>
+
+I shipped Android and iOS apps, integrated REST APIs and led a mobile team. I divided work among developers and reviewed their code.
+
+</details>
+
+<details>
+<summary><strong>Zynerator · Full-Stack Developer Intern, OCP</strong> — Apr to Jun 2025</summary>
+
+I worked across Spring Boot services and Angular screens for enterprise operations, including requests, production, inventory and risk management.
+
+</details>
+
+<details>
+<summary><strong>Zynerator · Flutter Developer Intern</strong> — Oct 2024 to Mar 2025</summary>
+
+I worked remotely on enterprise Flutter applications backed by Spring Boot.
+
+</details>
+
+## Education & languages
+
+**Master’s in Artificial Intelligence and Applications** · 2025–2027, in progress  
+Faculté Polydisciplinaire d’Ouarzazate, Morocco
+
+**AWS Certified Developer – Associate**
+
+Arabic · Native　｜　English · C1　｜　French · B2　｜　German · B1
+
+<details>
+<summary><strong>Previous degrees and additional training</strong></summary>
+
+- **2024–2025** · Bachelor’s in Computer Systems Engineering and Web Technologies, EST Sidi Bennour
+- **2022–2024** · Specialized Technician in Digital Development, Mobile track, OFPPT ISTA NTIC Syba, Marrakech
+
+Additional training in Java and Spring Boot microservices, Dart and Flutter, Firebase chat apps, AngularJS and Figma UI/UX design.
 
 </details>
 
@@ -87,7 +109,8 @@ Built Flutter features for enterprise applications backed by Spring Boot.
 
 <div align="center">
 
-**Hiring for a Flutter or full-stack role?**  
-[View my portfolio](https://www.abderrahman.me) · [Get in touch](mailto:abderrahmanboubligha@gmail.com)
+**Have a mobile app or full-stack role in mind?**
+
+[abderrahmanboubligha@gmail.com](mailto:abderrahmanboubligha@gmail.com)　·　[abderrahman.me ↗](https://www.abderrahman.me)
 
 </div>
